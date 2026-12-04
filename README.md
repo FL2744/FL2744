@@ -41,7 +41,7 @@ The public-facing site for my FL 2744: AI and Global Languages class is **[here]
 **Knowledge & Research**
 
 &emsp;**[ROGUE](https://github.com/FL2744/ROGUE)**  
-&emsp;A modular language-model research project with shared context, independent workers, probability voting, and a native macOS ARC workspace.
+&emsp;A modular language model with independent workers and probability voting.
 
 &emsp;**[ARC Explorer](https://github.com/FL2744/ARC-Explorer)**  
 &emsp;A macOS workspace for ARC connections, cluster resources, jobs, remote files, terminals, and Jupyter sessions.
