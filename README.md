@@ -49,8 +49,8 @@ The public-facing site for my FL 2744: AI and Global Languages class is **[here]
 &emsp;**[LAMP](https://github.com/FL2744/LAMP)**  
 &emsp;Latent Associative Memory Programming: an interactive laboratory for persistent memory in an LLM. 
 
-&emsp;**[SAGE](https://github.com/FL2744/SAGE)**  
-&emsp;SAGE: Synthetic Automated Generator of Encyclopedias
+&emsp;**[Compendium](https://github.com/FL2744/Compendium)**  
+&emsp;Native macOS research and encyclopedia builder
 
 &emsp;**[Encyclopedia of Artificial Intelligence](https://github.com/FL2744/Encyclopedia-of-Artificial-Intelligence)**  
 &emsp;A reference guide to the ideas, methods, people, and institutions shaping artificial intelligence. 
